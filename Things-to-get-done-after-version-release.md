@@ -8,3 +8,4 @@
 3. Go over the F.A.Q. and scratch anything that is fixed by noting the release it was fixed
    - https://www.moddb.com/mods/might-magic-heroes-55/tutorials/mmh55-faq-troubleshooting
 4. Change DL links in #info-faq
+5. Tag @Druids in #translation channel with a brief message on text changes and include translation tutorial link https://www.moddb.com/mods/might-magic-heroes-55/tutorials/mod-translation-guide
